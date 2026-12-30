@@ -8,32 +8,32 @@ import { motion } from "framer-motion"
 const experiences = [
   {
     period: "Nov 2024 — Present",
-    title: "Founder & Principal AI Architect",
-    company: "RimansTech Industries (London, UK)",
+    title: "Founder, Director & Principal AI Architect",
+    company: "RimansTech Industries Ltd (London, UK)",
     location: "London, United Kingdom",
-    type: "Technology Venture Leadership",
+    type: "Inc. 24 Nov 2026 • Co. No. 17597995 (Pre-Revenue)",
     description:
-      "Directing the strategic product vision, applied machine learning research, and full-stack engineering of RimansTech Industries (rimanstech.com). Conceived and shipped 5 proprietary AI systems across neuroimaging, consumer generative vision, browser agents, and STEM education.",
+      "Founded as an independent AI product studio in Nov 2024 and incorporated as RimansTech Industries Ltd on 24 November 2026 (Companies House No. 17597995, pre-revenue; rimanstech.com). Conceived and shipped 5 proprietary AI systems across neuroimaging research, consumer generative vision, browser agents, and STEM education.",
     achievements: [
-      "Architected AlzDetect (alzdetect.live), achieving 99.00% accuracy in clinical Alzheimer's MRI classification",
-      "Engineered VoiceDress (voicedress.com) with multi-stage diffusion try-on and recurring Stripe memberships",
+      "Architected AlzDetect (alzdetect.live), achieving 98.84% held-out test accuracy (n=6,400; 0.9995 ROC-AUC) on ADNI-based MRI data",
+      "Engineered VoiceDress (voicedress.com) with multi-stage diffusion try-on and integrated Stripe subscription functionality",
       "Built Pointly (gopointly.com) Chrome Manifest V3 extension with zero auto-clicks security guarantee",
-      "Organized official AI Quest London Rooftop Playtesting showcase at cloudM Tower of London"
+      "Hosted the inaugural AI Quest London Playtesting & Networking Event (13 Nov 2026, citizenM Tower of London)"
     ],
     technologies: ["AI Systems Architecture", "Vision Transformers", "Next.js 16", "FastAPI", "Stripe API", "Docker"],
   },
   {
-    period: "Sept 2025 — Present",
-    title: "Technical Operations Specialist",
-    company: "Deloitte (London, UK)",
+    period: "Aug 2025 — Present",
+    title: "Workplace Operations",
+    company: "Deloitte, London, UK",
     location: "London, United Kingdom",
-    type: "Workplace Technology",
+    type: "Contracted Service Role",
     description:
-      "Managing enterprise smart facilities technology and client service infrastructure across Deloitte's London headquarters. Supporting workspace navigation, automated access control (Cardex/Gallagher), and smart workplace systems.",
+      "Supporting enterprise smart facilities technology and workplace operations across Deloitte UK's London executive workspaces, including smart wayfinding and automated physical security access management (Cardex/Gallagher).",
     achievements: [
-      "Maintain operations of Deloitte Smart Wayfinding and executive facility navigation systems",
-      "Advised by Barry Evans, Director of Workplace Technology at Deloitte UK, on applied AI deployment",
-      "Coordinate critical contractor permits and facility compliance across high-density client buildings"
+      "Support operations of Deloitte Smart Wayfinding and executive facility navigation systems",
+      "Mentored by Barry Evans, Director of Workplace Technology at Deloitte UK, on translating applied AI research into scalable solutions",
+      "Coordinate operational workflows and facility systems across high-density client buildings"
     ],
     technologies: ["Smart Workplace Systems", "Cardex / Gallagher", "Enterprise Operations", "Wayfinding"],
   },
@@ -54,8 +54,8 @@ const experiences = [
   {
     period: "Feb 2018 — Aug 2025",
     title: "Founder & Technical Lead",
-    company: "The Legitimate Store (E-commerce)",
-    location: "Remote / Hybrid",
+    company: "The Legitimate Store (Retail & E-Commerce, Nigeria)",
+    location: "Nigeria",
     type: "Digital Commerce Venture",
     description:
       "Founded and engineered an e-commerce platform. Developed 'Lana', an applied machine learning system for demand forecasting and customer purchase recommendation. Built responsive PWA with deterministic state.",

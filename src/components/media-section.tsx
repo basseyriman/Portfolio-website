@@ -30,7 +30,7 @@ const mediaFeatures = [
     outlet: "ThisDay", 
     date: "March 27, 2026",
     headline: "Vision Transformer System to Detect Early Alzheimer's from Brain Scans",
-    quote: "Coverage of Bassey Riman's 99% accuracy diagnostic benchmarks and clinical interpretability research.",
+    quote: "Coverage of Bassey Riman's explainable Vision Transformer research for Alzheimer's MRI classification.",
     logo: "/thisday-logo.png",
     link: "https://www.thisdaylive.com/2026/03/27/uk-based-ai-researcher-develops-vision-transformer-system-to-detect-early-alzheimers-from-brain-scans/",
     type: "National Daily Feature",
@@ -56,9 +56,9 @@ const speakingEngagements = [
     organizer: "RimansTech Industries",
     date: "Friday 13 November 2026 (5:30–9:30 PM)",
     location: "cloudM Rooftop Bar, citizenM Tower of London (EC3N 4DJ)",
-    stats: "Ticketed Eventbrite Session • UK AI Engineers & Data Scientists",
-    description: "In-person playtesting of the 240-card Engineer Edition of AI Quest, evaluating 7-stage ML pipeline rules and fostering collaboration across London's AI ecosystem.",
-    link: "https://www.eventbrite.com/e/ai-quest-london-board-game-playtesting-rooftop-networking-tickets-2003906013831",
+    stats: "Completed Event • UK AI, ML & Healthcare Professionals • 4 YouTube Videos",
+    description: "Completed in-person playtesting of the 240-card Engineer Edition of AI Quest, testing the 7-stage ML lifecycle mechanics and gathering feedback from London AI, ML, and healthcare professionals.",
+    link: "https://lnkd.in/p/eW3HNh6Q",
     dossier: "/dossiers/05_OC1_OC3_AI_Quest_System_Architecture_3Page_Spec.pdf"
   }
 ]

@@ -12,12 +12,12 @@ const architectureCards = [
     domain: "Clinical Neuroimaging",
     statusBadge: "ELSEVIER NEURI-D-26-00260R1",
     statusColor: "text-primary bg-primary/10 border-primary/30",
-    keyMetricNumber: "99.00%",
-    keyMetricLabel: "Test Accuracy",
-    secondaryMetric: "0.9994 ROC-AUC",
+    keyMetricNumber: "98.84%",
+    keyMetricLabel: "Held-Out Test Accuracy",
+    secondaryMetric: "0.9995 ROC-AUC",
     stack: "PyTorch • ViT-B/32 • 12-Layer Attention Rollout • Grad-CAM • FastAPI",
-    summary: "Evaluated by Dr. Ademola Adewara (Principal Medical Officer). Classifies 4 Alzheimer's stages across 5,120 brain MRIs with physician explainability. 51-page revision with comprehensive reviewer responses submitted.",
-    verificationNote: "5,120 Brain MRIs Evaluated (NHS)",
+    summary: "Independently reviewed by Dr. Ademola Adewara (Principal Medical Officer). Classifies 4 Alzheimer's MRI stages across a 41,663-image ADNI-based corpus (n=6,400 held-out test slices) with attention-based visual explainability, ahead of further multi-centre clinical validation.",
+    verificationNote: "41,663 ADNI-Based MRI Corpus",
     liveHref: "https://www.alzdetect.live/"
   },
   {
@@ -44,8 +44,8 @@ const architectureCards = [
     keyMetricLabel: "Vector Cards Shipped",
     secondaryMetric: "15 ML Domains",
     stack: "React 19 • WebAudio DSP • 300 DPI Prepress • Directed Acyclic Graph",
-    summary: "Models the end-to-end 7-stage ML lifecycle with zero-scroll mobile cockpit. Official ticketed industry playtesting event hosted at cloudM Rooftop Bar, citizenM Tower of London.",
-    verificationNote: "cloudM Tower of London Event",
+    summary: "Models the end-to-end 7-stage ML lifecycle with zero-scroll mobile cockpit. Inaugural industry playtesting & networking event completed on 13 November 2026 at citizenM Tower of London.",
+    verificationNote: "Playtested 13 Nov 2026 (London)",
     liveHref: "https://www.aiquestgame.com/"
   },
   {
@@ -239,8 +239,8 @@ export function HeroSection() {
           {/* Institutional Metric Ribbon - Swiss Instrument Cluster */}
           <div className="max-w-5xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-4 text-left">
             <div className="p-5 rounded-xl glass-card border border-white/[0.08] hover:border-white/20 transition-colors">
-              <div className="text-3xl sm:text-4xl font-extrabold text-white font-mono tracking-tight">99.00%</div>
-              <div className="text-xs text-neutral-400 mt-1.5 font-medium">AlzDetect ViT-B/32 MRI Accuracy</div>
+              <div className="text-3xl sm:text-4xl font-extrabold text-white font-mono tracking-tight">98.84%</div>
+              <div className="text-xs text-neutral-400 mt-1.5 font-medium">AlzDetect Test Accuracy (n=6,400)</div>
             </div>
             <div className="p-5 rounded-xl glass-card border border-white/[0.08] hover:border-primary/40 transition-colors">
               <div className="text-3xl sm:text-4xl font-extrabold text-primary font-mono tracking-tight">NEURI-R1</div>

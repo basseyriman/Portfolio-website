@@ -54,9 +54,9 @@ export function AboutSection() {
             className="grid grid-cols-2 lg:grid-cols-4 gap-8 mt-16 w-full py-12 border-y border-white/5 bg-primary/5 rounded-3xl"
           >
             {[
-              { label: "AI Expertise", value: "8+ Years" },
-              { label: "Systems Deployed", value: "11+" },
-              { label: "Clinical Accuracy", value: "98%" },
+              { label: "MSc AI Award", value: "Distinction" },
+              { label: "Shipped AI Products", value: "5" },
+              { label: "Held-Out Test Acc.", value: "98.84%" },
               { label: "Press Features", value: "National" },
             ].map((stat, i) => (
               <div key={i} className="flex flex-col items-center">

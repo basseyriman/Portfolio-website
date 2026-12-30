@@ -53,7 +53,7 @@ const skillCategories = [
       "Next.js 16 (App Router) & React 19",
       "TypeScript, Python & C++ WASM Toolchains",
       "High-Performance Asynchronous APIs",
-      "Commercial Stripe Recurring Subscriptions",
+      "Stripe Subscription & Webhook Integration",
       "Docker Production Containerization",
       "Vercel Edge & Cloud Deployment",
     ],

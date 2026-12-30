@@ -33,14 +33,14 @@ const projects: Project[] = [
     productionStatus: "ELSEVIER NEURI-D-26-00260R1",
     statusColor: "text-primary bg-primary/10 border-primary/30",
     description:
-      "Architected an end-to-end medical deep learning platform that classifies four stages of Alzheimer's Disease from 5,120 brain MRI scans using a Vision Transformer (ViT-B/32). Integrates 12-layer Attention Rollout and Grad-CAM for physician-level interpretability. Submitted to Elsevier Neuroscience Informatics (Ref: NEURI-D-26-00260R1, 51-page revision with comprehensive reviewer responses) and clinically evaluated by Dr. Ademola Adewara (Principal Medical Officer).",
+      "Architected an end-to-end medical deep learning research prototype classifying four stages of Alzheimer's disease from a 41,663-image ADNI-based brain MRI corpus (n=6,400 held-out test slices) using a Vision Transformer (ViT-B/32). Integrates 12-layer Attention Rollout and Grad-CAM for visual interpretability. Manuscript under revision following peer review at Elsevier Neuroscience Informatics (Ref: NEURI-D-26-00260R1) and independently reviewed by Dr. Ademola Adewara (Principal Medical Officer).",
     image: "/alzdetect-device.png",
     technologies: ["Vision Transformers (ViT-B/32)", "FastAPI", "Next.js 15", "PyTorch", "Docker", "Explainable AI (XAI)"],
-    authorityTags: ["Clinical Neuroimaging", "99.00% Accuracy", "0.9994 ROC-AUC", "Elsevier NEURI-D-26-00260R1"],
+    authorityTags: ["Research Prototype", "98.84% Accuracy", "0.9995 ROC-AUC", "Elsevier NEURI-D-26-00260R1"],
     metrics: [
-      "99.00% Test Accuracy & 0.9901 Macro F1 across 5,120 brain MRIs",
-      "12-layer attention rollout maps highlighting hippocampal atrophy",
-      "Evaluated & clinically validated by NHS/hospital medical officers"
+      "98.84% held-out test accuracy (n=6,400) & 99.24% macro F1 on 41,663-image corpus",
+      "12-layer attention rollout maps with SHA-256 audited partitions (40,384 files)",
+      "Independent medical review noting strong potential ahead of further clinical validation"
     ],
     github: "https://github.com/basseyriman/AlzDetect",
     demo: "https://www.alzdetect.live/",
@@ -72,17 +72,17 @@ const projects: Project[] = [
     category: "simulation",
     title: "AI Quest — Machine Learning Simulation Platform",
     subtitle: "Cloud Tabletop & Prepress ML Education Engine",
-    productionStatus: "EVENTBRITE TICKETING LIVE",
+    productionStatus: "PLAYTESTED NOV 2026",
     statusColor: "text-primary bg-primary/10 border-primary/30",
     description:
-      "Conceived and engineered a comprehensive simulation engine that models the end-to-end 7-stage machine learning lifecycle across 15 mission domains and 240 vector cards. Engineered with a zero-scroll mobile game cockpit (<1024px), procedural WebAudio synthesizer for iOS silent-switch unlock, and 300-DPI prepress print manufacturing pipeline. Hosting London rooftop playtesting at cloudM Tower of London.",
+      "Conceived and engineered a comprehensive simulation engine that models the end-to-end 7-stage machine learning lifecycle across 15 mission domains and 240 vector cards. Engineered with a zero-scroll mobile game cockpit (<1024px), procedural WebAudio synthesizer for iOS silent-switch unlock, and 300-DPI prepress print manufacturing pipeline. Inaugural London playtesting event completed on 13 November 2026 at citizenM Tower of London.",
     image: "/product-ai-quest.png",
     technologies: ["TypeScript", "React 19", "Next.js", "WebAudio DSP", "Prepress Automation", "DAG State Machine"],
-    authorityTags: ["7-Stage ML DAG", "240 Card Engine", "15 ML Domains", "London Rooftop Event"],
+    authorityTags: ["7-Stage ML DAG", "240 Card Engine", "15 ML Domains", "Playtested 13 Nov 2026"],
     metrics: [
       "240 physical & digital simulation cards across 15 ML domains",
       "Zero-scroll mobile game cockpit with real-time DAG validation",
-      "Ticketed London industry playtesting event at cloudM Tower of London"
+      "Completed London playtesting & networking event (13 Nov 2026, citizenM Tower of London)"
     ],
     github: "https://github.com/basseyriman/ai-quest",
     demo: "https://www.aiquestgame.com/",
@@ -93,17 +93,17 @@ const projects: Project[] = [
     category: "multimodal",
     title: "VoiceDress — Generative Fashion & Virtual Try-On",
     subtitle: "Voice-First Multimodal Wardrobe Stylist",
-    productionStatus: "STRIPE MONETIZED",
+    productionStatus: "STRIPE INTEGRATED",
     statusColor: "text-primary bg-primary/10 border-primary/30",
     description:
-      "Engineered an autonomous voice-orchestrated personal styling and virtual try-on progressive web app (PWA). Users speak an occasion or mood, and the NLP engine resolves their wardrobe, integrates real-time weather, matches style color theory, and renders layered diffusion try-on onto their photograph via FASHN and fal.ai. Monorepo with active Stripe recurring subscriptions (£19/mo, £149/yr).",
+      "Engineered a voice-orchestrated generative fashion and virtual try-on progressive web app (PWA). Users speak an occasion or mood, and the NLP engine resolves their wardrobe, integrates real-time weather, matches style color theory, and renders layered diffusion try-on onto their photograph via FASHN and fal.ai, with integrated Stripe subscription functionality (£19/mo, £149/yr).",
     image: "/voicedress_live.png",
     technologies: ["Next.js 16", "TypeScript", "fal.ai / FASHN", "Stripe Checkout", "Firebase Firestore", "Web Speech API"],
-    authorityTags: ["Multimodal GenAI", "Virtual Try-On", "Commercial Stripe Billing", "PWA"],
+    authorityTags: ["Multimodal GenAI", "Virtual Try-On", "Stripe Integration", "PWA"],
     metrics: [
       "Two-stage sequential diffusion try-on (apparel + accessories)",
       "WebKit audio unlocker and speech-driven wardrobe item swapping",
-      "Active commercial Stripe monetization tiers (£19/mo & £149/yr)"
+      "Integrated Stripe subscription functionality (£19/mo & £149/yr tiers)"
     ],
     github: "https://github.com/basseyriman/VoiceDress",
     demo: "https://www.voicedress.com/",

@@ -11,7 +11,7 @@ interface Dossier {
   id: string
   number: string
   criteria: string
-  criteriaCategory: "MC" | "OC1" | "OC2" | "OC3" | "OC4"
+  criteriaCategory: "MC" | "OC2" | "OC3"
   title: string
   subtitle: string
   pages: number
@@ -23,25 +23,25 @@ interface Dossier {
 const dossiers: Dossier[] = [
   {
     id: "01",
-    number: "Evidence 01",
-    criteria: "Mandatory Criteria (MC) — National Media Recognition",
+    number: "MC_01",
+    criteria: "Mandatory Criterion (MC) — National Media Recognition",
     criteriaCategory: "MC",
     title: "National Media Recognition & AI Editorial Interviews",
-    subtitle: "The Nation, Vanguard & ThisDay National Dailies",
+    subtitle: "Vanguard & The Nation National Dailies",
     pages: 3,
     fileSize: "0.34 MB",
     pdfUrl: "/dossiers/01_MC_National_Media_Recognition_Dossier.pdf",
     highlights: [
-      "Full mastheads, bylines & verified digital URLs across Nigeria's top 3 national dailies",
-      "Features Dr. Ademola Adewara clinical validation & editorial interview by Chioma Okoye",
-      "Certified readership exceeding 1.2M+ combined daily circulation & digital Reach"
+      "Full mastheads, bylines & verified digital URLs across Vanguard & The Nation",
+      "Editorial interview by Chioma Okoye & national feature on AlzDetect research",
+      "Documented readership reach across two leading Nigerian national dailies"
     ]
   },
   {
     id: "02",
-    number: "Evidence 02",
-    criteria: "Mandatory (MC) & Optional Criteria 2 (OC2) — UK AI Keynote",
-    criteriaCategory: "OC2",
+    number: "MC_02",
+    criteria: "Mandatory Criterion (MC) — UK AI Keynote",
+    criteriaCategory: "MC",
     title: "UK AI Speaking Keynote & Technical Panelist",
     subtitle: "Inspiring Diversity 2026 at Soul Mama Stratford, London",
     pages: 3,
@@ -55,57 +55,57 @@ const dossiers: Dossier[] = [
   },
   {
     id: "03",
-    number: "Evidence 03",
-    criteria: "Optional Criteria 1 (OC1) & 3 (OC3) — Clinical AI Platform",
-    criteriaCategory: "OC1",
-    title: "AlzDetect Clinical Neuroimaging Platform Spec",
-    subtitle: "Vision Transformer (ViT-B/32) Diagnostic Architecture",
+    number: "OC3_01",
+    criteria: "Optional Criterion 3 (OC3) — Neuro-AI Architecture",
+    criteriaCategory: "OC3",
+    title: "AlzDetect Explainable ViT-B/32 System Architecture Spec",
+    subtitle: "Vision Transformer (ViT-B/32) Research Prototype",
     pages: 3,
-    fileSize: "0.28 MB",
+    fileSize: "2.12 MB",
     pdfUrl: "/dossiers/03_OC1_OC3_AlzDetect_ViT_System_Architecture_Spec.pdf",
     highlights: [
-      "99.00% test accuracy & 0.9994 ROC-AUC on 5,120 brain MRI scans",
-      "12-layer attention rollout maps showing hippocampal atrophy detection",
-      "Clinical evaluation by Dr. Ademola Adewara (Principal Medical Officer)"
+      "98.84% held-out test accuracy (n=6,400) & 0.9995 ROC-AUC on 41,663-image corpus",
+      "12-layer attention rollout visualizations for model interpretability",
+      "Independent review by Dr. Ademola Adewara (Principal Medical Officer)"
     ]
   },
   {
     id: "04",
-    number: "Evidence 04",
-    criteria: "Optional Criteria 4 (OC4) & 3 (OC3) — Academic Research",
-    criteriaCategory: "OC4",
+    number: "OC3_02",
+    criteria: "Optional Criterion 3 (OC3) — Peer-Reviewed Revision",
+    criteriaCategory: "OC3",
     title: "Elsevier Neuroscience Informatics Research Dossier",
-    subtitle: "Paper NEURI-D-26-00260R1 (51-Page Revision Under Review)",
+    subtitle: "Paper NEURI-D-26-00260R1 (Under Revision Following Peer Review)",
     pages: 3,
-    fileSize: "0.64 MB",
+    fileSize: "2.78 MB",
     pdfUrl: "/dossiers/04_OC4_OC3_AlzDetect_ViT_Elsevier_Research_Dossier.pdf",
     highlights: [
-      "Editorial submission receipt, ScholarOne tracking & 51-page revised manuscript",
+      "Editorial submission tracking & revised manuscript under peer review",
       "Supervised by Prof. Claudio Angione (Professor of AI, Teesside University)",
-      "Rigorous ablation studies comparing ViT against ResNet-50 and EfficientNet-B0"
+      "SHA-256 partition audit (40,384 files) & perturbation faithfulness benchmarks"
     ]
   },
   {
     id: "05",
-    number: "Evidence 05",
-    criteria: "Optional Criteria 1 (OC1) & 3 (OC3) — Simulation Engine",
-    criteriaCategory: "OC1",
+    number: "OC3_03",
+    criteria: "Optional Criterion 3 (OC3) — Simulation Engine",
+    criteriaCategory: "OC3",
     title: "AI Quest Machine Learning Simulation Platform",
-    subtitle: "Cloud Tabletop Engine & London Rooftop Playtesting",
+    subtitle: "Cloud Tabletop Engine & Completed London Playtesting",
     pages: 3,
-    fileSize: "0.66 MB",
+    fileSize: "2.76 MB",
     pdfUrl: "/dossiers/05_OC1_OC3_AI_Quest_System_Architecture_3Page_Spec.pdf",
     highlights: [
       "7-stage ML pipeline DAG state engine with 240 physical & digital vector cards",
       "Procedural WebAudio DSP synthesizer for iOS silent-switch unlock & zero-scroll cockpit",
-      "Ticketed Eventbrite playtesting session at cloudM Tower of London (citizenM)"
+      "Completed London playtesting (13 Nov 2026) with LinkedIn recap & 4 YouTube videos"
     ]
   },
   {
     id: "06",
-    number: "Evidence 06",
-    criteria: "Optional Criteria 1 (OC1) & 3 (OC3) — EdTech Platform",
-    criteriaCategory: "OC1",
+    number: "OC3_04",
+    criteria: "Optional Criterion 3 (OC3) — EdTech Platform",
+    criteriaCategory: "OC3",
     title: "Young AI Explorers Platform Architecture Spec",
     subtitle: "Multi-Tenant Generative Curriculum Engine",
     pages: 3,
@@ -119,8 +119,8 @@ const dossiers: Dossier[] = [
   },
   {
     id: "07",
-    number: "Evidence 07",
-    criteria: "Optional Criteria 2 (OC2) — Published Book & UK Impact",
+    number: "OC2_01",
+    criteria: "Optional Criterion 2 (OC2) — Published Book & UK Impact",
     criteriaCategory: "OC2",
     title: "Amazon UK Published STEM Book & UK Educational Outreach",
     subtitle: "Young AI Explorers (Amazon ASIN: B0H4KGNW3B)",
@@ -129,56 +129,56 @@ const dossiers: Dossier[] = [
     pdfUrl: "/dossiers/07_OC2_Young_AI_Explorers_Book_and_UK_Schools_Impact.pdf",
     highlights: [
       "Official Amazon KDP catalog proof, ASIN metadata & 41-page print publication",
-      "Grassroots book donation initiative for UK school libraries (Harris Primary Academy)",
-      "STEM curriculum framework adopted across UK and international educational settings"
+      "Grassroots book donation initiative for UK primary school libraries",
+      "Structured Story → Lesson → Fact → Quiz AI literacy pedagogy for ages 9–12"
     ]
   },
   {
     id: "08",
-    number: "Evidence 08",
-    criteria: "Optional Criteria 1 (OC1) & 3 (OC3) — Autonomous Products",
-    criteriaCategory: "OC1",
+    number: "OC3_05",
+    criteria: "Optional Criterion 3 (OC3) — Autonomous Products",
+    criteriaCategory: "OC3",
     title: "VoiceDress & Pointly Autonomous AI Products Spec",
     subtitle: "Multimodal Generative Styling & Chrome MV3 Navigation",
     pages: 3,
-    fileSize: "0.34 MB",
+    fileSize: "2.20 MB",
     pdfUrl: "/dossiers/08_OC1_OC3_VoiceDress_and_Pointly_Autonomous_AI_Products_Spec.pdf",
     highlights: [
-      "VoiceDress: Fal.ai/FASHN diffusion pipeline with active Stripe subscriptions (£19/mo, £149/yr)",
+      "VoiceDress: fal.ai/FASHN diffusion pipeline with integrated Stripe subscription functionality",
       "Pointly: Chrome MV3 extension with DOM MutationObserver & strict Zero Auto-Clicks security",
       "Production cloud deployments at voicedress.com and gopointly.com"
     ]
   },
   {
     id: "09",
-    number: "Evidence 09",
-    criteria: "Optional Criteria 2 (OC2) — Technical Thought Leadership",
+    number: "OC2_02",
+    criteria: "Optional Criterion 2 (OC2) — Technical Thought Leadership",
     criteriaCategory: "OC2",
     title: "Technical Thought Leadership & Open-Source Engineering",
     subtitle: "Medium Publications (@basseyriman) & GitNexus Contribution",
     pages: 3,
-    fileSize: "0.28 MB",
+    fileSize: "0.73 MB",
     pdfUrl: "/dossiers/09_OC2_Technical_Thought_Leadership_and_Peer_Education_Dossier.pdf",
     highlights: [
-      "3 peer-reviewed technical deep-dives on Medium (@basseyriman) covering Next.js, PWAs, and React",
+      "3 technical deep-dive articles on Medium (@basseyriman) covering Next.js, PWAs, and React",
       "GitNexus Open-Source Contribution: Authored AbortController streaming cancellation for LangGraph (PR #1615)",
       "22 public repositories on GitHub (@basseyriman) with reproducible open-source implementations"
     ]
   },
   {
     id: "10",
-    number: "Evidence 10",
-    criteria: "Mandatory (MC) & Optional Criteria 1 (OC1) — Founder Track Record",
+    number: "MC_03",
+    criteria: "Mandatory Criterion (MC) — Founder Track Record",
     criteriaCategory: "MC",
-    title: "RimansTech Industries Founder & Ecosystem Traction",
-    subtitle: "UK AI Commercialization, Pipeline & Governance",
+    title: "RimansTech Industries Founder & London Playtesting Event",
+    subtitle: "UK Companies House No. 17597995 (Inc. 24 Nov 2026 • Pre-Revenue)",
     pages: 3,
-    fileSize: "0.28 MB",
+    fileSize: "3.81 MB",
     pdfUrl: "/dossiers/10_MC_OC1_RimansTech_Industries_Founder_and_Ecosystem_Traction_Dossier.pdf",
     highlights: [
-      "Executive governance & multi-product IP portfolio oversight across 5 proprietary systems",
-      "Stripe payment infrastructure, SaaS monetization, and commercial enterprise roadmap",
-      "Alignment with UK National AI Strategy, NHS AI lab priorities, and London tech cluster"
+      "Founder & sole active director across 5 proprietary AI product deployments",
+      "Completed inaugural AI Quest London playtest (13 Nov 2026) with photos & 4 YouTube videos",
+      "Pre-revenue UK studio building applied AI research and education products"
     ]
   }
 ]
@@ -204,7 +204,7 @@ export function EvidenceVaultSection() {
             Tech Nation Evidence Vault
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-            Ten strictly formatted, 3-page technical evidence dossiers demonstrating Mandatory Criteria (MC) and Optional Criteria (OC1–OC4) for UK Global Talent endorsement in Digital Technology.
+            Ten strictly formatted, 3-page technical evidence dossiers demonstrating Mandatory Criterion (MC), Optional Criterion 2 (OC2), and Optional Criterion 3 (OC3) for UK Global Talent (Exceptional Promise) in Digital Technology.
           </p>
         </div>
 
@@ -214,13 +214,13 @@ export function EvidenceVaultSection() {
             <div className="space-y-2 max-w-2xl">
               <div className="flex items-center gap-2">
                 <Badge className="bg-primary/20 text-primary border border-primary/40 font-mono text-xs">MANDATORY APPLICATION CORE</Badge>
-                <Badge variant="outline" className="border-emerald-500/40 text-emerald-300 font-mono text-xs">3 Pages Each • Under 1.5 MB</Badge>
+                <Badge variant="outline" className="border-emerald-500/40 text-emerald-300 font-mono text-xs">3 Pages Each • Verified PDFs</Badge>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold text-foreground tracking-tight">
-                Executive CV, 950-Word Personal Statement & Recommendation Letters
+                Executive CV & Recommendation Letters (3 of 3)
               </h3>
               <p className="text-xs sm:text-sm text-muted-foreground">
-                Official documents referencing all 10 technical evidences, Dr. Ademola Adewara clinical validation, Prof. Claudio Angione academic supervision (Teesside), and Barry Evans industry endorsement (Deloitte UK).
+                Official documents referencing all 10 technical dossiers (MC_01–03, OC2_01–02, OC3_01–05), endorsed by Prof. Claudio Angione (Teesside University), Barry Evans (Deloitte UK), and Dr. Tokunbo Alaga Olorundami (York St John University).
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3 shrink-0">
@@ -244,10 +244,9 @@ export function EvidenceVaultSection() {
         <div className="flex flex-wrap items-center justify-center gap-2 mb-12">
           {[
             { label: "All 10 Dossiers", value: "ALL" },
-            { label: "Mandatory (MC)", value: "MC" },
-            { label: "OC1: Innovation", value: "OC1" },
-            { label: "OC2: Outside Work", value: "OC2" },
-            { label: "OC4: Academic Research", value: "OC4" },
+            { label: "MC: Recognition (3)", value: "MC" },
+            { label: "OC2: Outside Work (2)", value: "OC2" },
+            { label: "OC3: Contribution (5)", value: "OC3" },
           ].map((tab) => (
             <button
               key={tab.value}

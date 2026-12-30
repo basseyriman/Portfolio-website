@@ -8,11 +8,11 @@ import { motion } from "framer-motion"
 const achievements = [
   {
     icon: Stethoscope,
-    title: "Clinical Neuro-AI Validation",
-    subtitle: "AlzDetect Clinical Evaluation",
-    description: "Evaluated by Dr. Ademola Adewara (Principal Medical Officer, FMC Iddo-Ekiti). Formally verified that the 12-layer attention rollout maps accurately pinpoint early hippocampal atrophy for physician trust.",
-    metric: "99.00% Accuracy",
-    subtext: "5,120 Brain MRIs Evaluated"
+    title: "Explainable Neuro-AI Review",
+    subtitle: "AlzDetect Independent Prototype Review",
+    description: "Independently reviewed by Dr. Ademola Adewara (Principal Medical Officer, FMC Iddo-Ekiti), noting that AlzDetect's attention-rollout visualizations and MRI workflow show strong potential ahead of further multi-centre clinical validation.",
+    metric: "98.84% Accuracy",
+    subtext: "41,663 ADNI-Based Corpus"
   },
   {
     icon: GraduationCap,
@@ -26,8 +26,8 @@ const achievements = [
     icon: Award,
     title: "Journal Submission & Faithfulness",
     subtitle: "Elsevier Neuroscience Informatics",
-    description: "Authored manuscript NEURI-D-26-00260R1 demonstrating that Vision Transformers achieve 0.182 Deletion and 0.788 Insertion AUC faithfulness, outperforming CNN baselines. 51-page revision with comprehensive reviewer responses submitted.",
-    metric: "0.9994 ROC-AUC",
+    description: "Manuscript NEURI-D-26-00260R1 (under revision following peer review) achieving 99.24% macro F1 and 98.47% ± 0.53% 3-seed mean accuracy, with +0.1246 Deletion and +0.1539 Insertion AUC perturbation advantage (p < 0.05).",
+    metric: "0.9995 ROC-AUC",
     subtext: "Elsevier NEURI-D-26-00260R1"
   },
   {
@@ -40,11 +40,11 @@ const achievements = [
   },
   {
     icon: ShieldCheck,
-    title: "Commercial Multi-Product Venture",
-    subtitle: "RimansTech Industries",
-    description: "Founded London AI venture shipping 5 proprietary platforms with active Stripe recurring billing, live Vercel Edge deployments, and ticketed London rooftop industry events at cloudM Tower of London.",
+    title: "Product-Led AI Venture",
+    subtitle: "RimansTech Industries Ltd (Co. 17597995)",
+    description: "Incorporated UK venture (24 Nov 2026, pre-revenue) shipping 5 proprietary AI platforms — including VoiceDress with integrated Stripe subscription functionality — and hosting the completed AI Quest London playtesting event (13 Nov 2026).",
     metric: "5 Systems Shipped",
-    subtext: "London Headquarters"
+    subtext: "London, UK (Pre-Revenue)"
   },
   {
     icon: FileCheck,
